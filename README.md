@@ -1,11 +1,4 @@
-O motivo do gráfico não aparecer é que a API do serviço github-readme-activity-graph costuma ficar instável ou fora do ar com frequência, fazendo com que a imagem quebre e exiba apenas o texto alternativo (alt text).
 
-A melhor solução é utilizar o github-readme-stats, que é a alternativa mais estável e usada pela comunidade, mantida em servidores de alta disponibilidade pela Vercel.
-
-README.md Atualizado e Corrigido:
-Substitua todo o código do seu README.md pelo bloco abaixo. Além de trocar o gráfico por uma versão estável, aproveitamos para descomentar o ícone do PostgreSQL na tabela de skills, que é o banco que você está usando no projeto!
-
-HTML
 <img width=100% src="https://capsule-render.vercel.app/api?type=waving&color=008080&height=120&section=header"/>
 
 [![Typing SVG](https://readme-typing-svg.demolab.com/?color=00A8A8&size=35&center=true&vCenter=true&width=1000&lines=Nícolas+Martineli;Java+Developer;Information+Systems+Student+at+FHO)](https://git.io/typing-svg)
