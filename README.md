@@ -2,10 +2,6 @@
 
 [![Typing SVG](https://readme-typing-svg.demolab.com/?color=00A8A8&size=35&center=true&vCenter=true&width=1000&lines=N%C3%ADcolas+Martineli;Java+Developer;Information+Systems+Student+at+FHO)](https://git.io/typing-svg)
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=NicolasMartineli&theme=react-dark&bg_color=0D1117&color=00A8A8&line=00A8A8&point=00FFFF&area=true&hide_border=true" width="90%" alt="GitHub Activity Graph" />
-</p>
-
 ---
 
 <div align="center">
