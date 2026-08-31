@@ -1,8 +1,18 @@
+O motivo do gráfico não aparecer é que a API do serviço github-readme-activity-graph costuma ficar instável ou fora do ar com frequência, fazendo com que a imagem quebre e exiba apenas o texto alternativo (alt text).
+
+A melhor solução é utilizar o github-readme-stats, que é a alternativa mais estável e usada pela comunidade, mantida em servidores de alta disponibilidade pela Vercel.
+
+README.md Atualizado e Corrigido:
+Substitua todo o código do seu README.md pelo bloco abaixo. Além de trocar o gráfico por uma versão estável, aproveitamos para descomentar o ícone do PostgreSQL na tabela de skills, que é o banco que você está usando no projeto!
+
+HTML
 <img width=100% src="https://capsule-render.vercel.app/api?type=waving&color=008080&height=120&section=header"/>
 
 [![Typing SVG](https://readme-typing-svg.demolab.com/?color=00A8A8&size=35&center=true&vCenter=true&width=1000&lines=Nícolas+Martineli;Java+Developer;Information+Systems+Student+at+FHO)](https://git.io/typing-svg)
 
-[![Nícolas Martineli github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=NicolasMartineli&bg_color=000000&color=00A8A8&line=00A8A8&point=00FFFF&area=true&hide_border=true)](https://github.com/NicolasMartineli/github-readme-activity-graph)
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=NicolasMartineli&show_icons=true&theme=teal&hide_border=true&count_private=true" alt="Nícolas Martineli GitHub Stats" />
+</div>
 
 ---
 
@@ -13,8 +23,8 @@
     <tr>
       <td><img alt="Java" height="40" width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" /></td>
       <td><img alt="Spring" height="40" width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original.svg" /></td>
+      <td><img alt="PostgreSQL" height="40" width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" /></td>
       <td><img alt="MySQL" height="40" width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" /></td>
-      <!-- <td><img alt="PostgreSQL" height="40" width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" /></td> -->
       <td><img alt="Docker" height="40" width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" /></td>
       <td><img alt="Postman" height="40" width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postman/postman-original.svg" /></td>
       <td><img alt="Git" height="40" width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" /></td>
