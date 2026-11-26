@@ -13,6 +13,7 @@
     <tr>
       <td><img alt="Java" height="40" width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" /></td>
       <td><img alt="Spring" height="40" width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original.svg" /></td>
+      <td><img alt="Hibernate" height="40" width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/hibernate/hibernate-original.svg" /></td>
       <td><img alt="PHP" height="40" width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" /></td>
       <td><img alt="MySQL" height="40" width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" /></td>
       <td><img alt="PostgreSQL" height="40" width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" /></td>
@@ -21,7 +22,7 @@
       <td><img alt="Git" height="40" width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" /></td>
       <td><img alt="GitHub" height="40" width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" /></td>
       <td><img alt="IntelliJ IDEA" height="40" width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/intellij/intellij-original.svg" /></td>
-      <td><img alt="Eclipse" height="40" width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/eclipse/eclipse-original.svg" /></td>
+      <td><img alt="VS Code" height="40" width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" /></td>
     </tr>
   </table>
   <br><br>
@@ -36,10 +37,13 @@
     🎓 Information Systems student at FHO, passionate about back-end development.
   </p>
   <p>
+    💼 Currently working as a Software Development Intern.
+  </p>
+  <p>
     ☕ I work with Java and Spring Boot, building REST APIs with a focus on clean architecture and good practices.
   </p>
   <p>
-    🚀 Always exploring new tools and technologies, from relational databases (MySQL and PostgreSQL) to modern deployment workflows with Docker.
+    🚀 Always exploring new tools and technologies, from relational databases and SQL (MySQL and PostgreSQL) to modern deployment workflows with Docker.
   </p>
   <p>
     📚 Continuously growing through university, personal projects, and hands-on courses.
