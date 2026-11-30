@@ -1,6 +1,6 @@
-<img width=100% src="https://capsule-render.vercel.app/api?type=waving&color=008080&height=120&section=header"/>
+<img width=100% src="https://capsule-render.vercel.app/api?type=waving&color=008080&height=120§ion=header"/>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com/?color=00A8A8&size=35&center=true&vCenter=true&width=1000&lines=Nícolas+Martineli;Java+Developer;Software+Development+Intern)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com/?color=00A8A8&size=35¢er=true&vCenter=true&width=1000&lines=Nícolas+Martineli;Java+Developer;Software+Development+Intern)](https://git.io/typing-svg)
 
 <div align="center">
   <p>🎓 Information Systems student at FHO · 💼 Software Development Intern</p>
@@ -13,8 +13,9 @@
 <summary><b>📁 Featured Projects</b></summary>
 <br>
 
-**[TaskFlow API](https://github.com/NicolasMartineli/taskflow-api)**
-REST API for collaborative team task management: teams, projects, tasks, and comments, with real business rules and per-team roles (ADMIN or MEMBER).
+### 🚀 [TaskFlow API](https://github.com/NicolasMartineli/taskflow-api) `Back-end API`
+
+REST API for collaborative team task management (teams, projects, tasks, and comments) with real business rules and per-team roles (`ADMIN` or `MEMBER`).
 
 - 🔐 Stateless JWT authentication with BCrypt and centralized role-based authorization in the service layer
 - 📄 Interactive OpenAPI documentation with Swagger UI
@@ -23,16 +24,33 @@ REST API for collaborative team task management: teams, projects, tasks, and com
 - 🧱 Layered architecture with DTO records, MapStruct, and a global exception handler
 - 🐘 PostgreSQL and pgAdmin running with Docker Compose
 
-`Java 17` `Spring Boot` `Spring Security` `JWT` `Hibernate` `PostgreSQL` `Docker` `Swagger`
-*Next steps: AWS deployment and automated tests.*
+**Stack:** `Java 17` · `Spring Boot` · `Spring Security` · `JWT` · `Hibernate` · `PostgreSQL` · `Docker` · `Swagger`  
+> *Next steps: AWS deployment and automated tests.*
 
-**Asset Management System** (internship, private repository)
-Internal system I developed on my own to manage company assets, such as laptops, batteries, and uniforms. It covers request flows (new asset, return, and replacement), custom asset types with configurable fields, delivery and return records, acceptance confirmation, and a history tab.
-`PHP` `SQL` `Docker`
+---
 
-**[Event Management System](https://github.com/NicolasMartineli/Event-Management-System)**
-Console app in pure Java to practice OOP: inheritance, polymorphism, generics, custom exceptions, and the Stream API.
-`Java` `OOP` `Collections` `Streams`
+### 🏢 Asset Management System `Internship · Private Repo`
+
+New internal module built from scratch and integrated into the company's existing management platform upon request, covering corporate equipment and supplies across dedicated **Asset Management** (admin) and **My Assets** (employee) views.
+
+- 📊 **Analytics Dashboard:** Visual charts tracking stock distribution by status (*Available*, *In Use*, *Written Off*), monthly delivery vs. return trends, requests by reason/status, and top allocated employees
+- 🏷️ **Inventory & Asset Registration:** Custom asset types supporting both serialized items (asset tag & serial number) and bulk stock supplies, with multi-criteria filtering
+- 🔄 **Request & Approval Workflow:** Employees submit requests categorized by type (*New Equipment*, *Replacement*, *Defect*) and urgency (*Low*, *Normal*, with automated email alerts for *High* priority), featuring manager feedback loops to edit and resubmit returned requests
+- 📦 **Delivery, Acceptance & Returns:** End-to-end assignment with employee acceptance confirmation, plus structured return intake logging item condition, destination (restock/write-off), and receiver
+- 📜 **Full Traceability:** Searchable movement history with individual lifecycle timelines per allocation
+
+**Stack:** `PHP` · `SQL` · `HTML` · `CSS` · `JavaScript` · `Docker`
+
+---
+
+### ☕ [Event Management System](https://github.com/NicolasMartineli/Event-Management-System) `Core Java · OOP`
+
+Console app in pure Java to practice OOP fundamentals without frameworks.
+
+- 🧩 Applied inheritance, polymorphism, generics, and custom exceptions
+- ⚡ Data manipulation and filtering using Collections and the Stream API
+
+**Stack:** `Java` · `OOP` · `Collections` · `Streams`
 
 </details>
 
@@ -65,8 +83,8 @@ Console app in pure Java to practice OOP: inheritance, polymorphism, generics, c
 
 - 🎓 Information Systems student at FHO, passionate about back-end development.
 - 💼 Currently working as a Software Development Intern.
-- 🚀 Always exploring new tools, from relational databases (MySQL and PostgreSQL) to deployment workflows with Docker and AWS.
-- 📚 Continuously growing through university, personal projects, and hands-on courses.
+- 🚀 Always exploring new technologies, cloud tools, and ways to build better back-end systems.
+- 📚 Continuously growing through university, personal projects, hands-on courses and work.
 
 </details>
 
@@ -84,4 +102,4 @@ Console app in pure Java to practice OOP: inheritance, polymorphism, generics, c
   </a>
 </div>
 
-<img width=100% src="https://capsule-render.vercel.app/api?type=waving&color=008080&height=120&section=footer"/>
+<img width=100% src="https://capsule-render.vercel.app/api?type=waving&color=008080&height=120§ion=footer"/>
