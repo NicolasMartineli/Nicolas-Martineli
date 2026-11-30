@@ -64,7 +64,7 @@ Console app in pure Java to practice OOP: inheritance, polymorphism, generics, c
 <br>
 
 - 🎓 Information Systems student at FHO, passionate about back-end development.
-- 💼 Currently working as a Software Development Intern, using PHP and SQL.
+- 💼 Currently working as a Software Development Intern.
 - 🚀 Always exploring new tools, from relational databases (MySQL and PostgreSQL) to deployment workflows with Docker.
 - 📚 Continuously growing through university, personal projects, and hands-on courses.
 
