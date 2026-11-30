@@ -1,8 +1,9 @@
-<img width=100% src="https://capsule-render.vercel.app/api?type=waving&color=008080&height=120§ion=header"/>
-
-[![Typing SVG](https://readme-typing-svg.demolab.com/?color=00A8A8&size=35¢er=true&vCenter=true&width=1000&lines=Nícolas+Martineli;Java+Developer;Software+Development+Intern)](https://git.io/typing-svg)
+<img width=100% src="https://capsule-render.vercel.app/api?type=waving&color=008080&height=120&section=header"/>
 
 <div align="center">
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com/?color=00A8A8&size=35&center=true&vCenter=true&width=800&lines=N%C3%ADcolas+Martineli;Java+Developer;Software+Development+Intern" alt="Typing SVG" />
+  </a>
   <p>🎓 Information Systems student at FHO · 💼 Software Development Intern</p>
   <p>☕ I build REST APIs with Java, Spring Boot, and Hibernate, focusing on clean architecture and good practices.</p>
 </div>
@@ -102,4 +103,4 @@ Console app in pure Java to practice OOP fundamentals without frameworks.
   </a>
 </div>
 
-<img width=100% src="https://capsule-render.vercel.app/api?type=waving&color=008080&height=120§ion=footer"/>
+<img width=100% src="https://capsule-render.vercel.app/api?type=waving&color=008080&height=120&section=footer"/>
